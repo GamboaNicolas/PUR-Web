@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PUR Rosario | Demo estática</title>
+  <meta
+    name="description"
+    content="Demo estática inspirada en PUR Rosario para probar deploy en Cloudflare Pages."
+  />
+  <meta name="theme-color" content="#101820" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Ir al inicio">
+      <span class="brand-mark">🌊</span>
+      <span>PUR Demo</span>
+    </a>
+
+    <button class="menu-button" aria-expanded="false" aria-controls="main-nav">
+      Menú
+    </button>
+
+    <nav id="main-nav" class="nav">
+      <a href="#inicio">Inicio</a>
+      <a href="#areas">Áreas</a>
+      <a href="#proyecto">Proyecto</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero section">
+      <div class="hero-content">
+        <p class="eyebrow">Pastoral Universitaria de Rosario</p>
+        <h1>Una demo estática simple para probar Cloudflare Pages</h1>
+        <p class="hero-text">
+          Esta página usa solo HTML, CSS y JavaScript. No necesita servidor Python,
+          base de datos ni build step. Está pensada como una primera prueba de hosting.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#areas">Ver secciones</a>
+          <a class="button secondary" href="#proyecto">Ver proyecto</a>
+        </div>
+      </div>
+
+      <div class="hero-card" aria-label="Resumen de la demo">
+        <span class="card-kicker">Demo</span>
+        <strong>Estática y liviana</strong>
+        <p>
+          Ideal para validar deploy, dominio, navegación y estilos antes de avanzar
+          con algo más grande.
+        </p>
+      </div>
+    </section>
+
+    <section class="section intro">
+      <p class="eyebrow">Referencia</p>
+      <h2>¿Qué significa que sea estática?</h2>
+      <p>
+        Significa que el sitio se compone de archivos que el navegador puede leer
+        directamente: <strong>index.html</strong>, <strong>styles.css</strong> y
+        <strong>script.js</strong>. A diferencia de Streamlit, no hay una aplicación
+        Python ejecutándose en el servidor.
+      </p>
+    </section>
+
+    <section id="areas" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Equipos</p>
+        <h2>Áreas de referencia</h2>
+        <p>
+          Tres tarjetas simples para probar layout responsive, jerarquía visual y
+          navegación dentro de la página.
+        </p>
+      </div>
+
+      <div class="grid">
+        <article class="feature-card">
+          <span class="feature-icon">🎨</span>
+          <p class="pill">Creatividad</p>
+          <h3>Arte y Diseño</h3>
+          <p>
+            Espacio para comunicar actividades, campañas, encuentros y piezas visuales.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-icon">🤝</span>
+          <p class="pill">Comunidad</p>
+          <h3>Sociales</h3>
+          <p>
+            Área de encuentro, diálogo, formación humana y participación universitaria.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-icon">🌱</span>
+          <p class="pill">Cuidado común</p>
+          <h3>Ecopuring</h3>
+          <p>
+            Iniciativas relacionadas con hábitos sostenibles, servicio y conciencia ambiental.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="proyecto" class="section split">
+      <div>
+        <p class="eyebrow">Acción</p>
+        <h2>Proyecto de referencia</h2>
+        <p>
+          Este bloque simula una sección para una actividad concreta. Puede adaptarse
+          para contar objetivos, fechas, responsables, fotos o próximos pasos.
+        </p>
+
+        <div class="callout">
+          <strong>Manos a la obra</strong>
+          <span>
+            Ejemplo de iniciativa solidaria: diagnóstico, planificación, jornada de trabajo
+            y cierre comunitario.
+          </span>
+        </div>
+      </div>
+
+      <div class="checklist-card">
+        <h3>Validaciones del hosting</h3>
+        <ul>
+          <li>El sitio carga desde <code>index.html</code>.</li>
+          <li>Los estilos se aplican desde <code>styles.css</code>.</li>
+          <li>El menú mobile usa <code>script.js</code>.</li>
+          <li>No hay dependencias externas obligatorias.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contacto" class="section contact">
+      <p class="eyebrow">Contacto</p>
+      <h2>Formulario simulado</h2>
+      <p>
+        Este formulario no envía datos. Sirve solo para comprobar interacción básica
+        en una página estática.
+      </p>
+
+      <form id="demo-form" class="form">
+        <label>
+          Nombre
+          <input type="text" name="name" placeholder="Tu nombre" required />
+        </label>
+
+        <label>
+          Mensaje
+          <textarea name="message" rows="4" placeholder="Escribí un mensaje de prueba" required></textarea>
+        </label>
+
+        <button class="button primary" type="submit">Simular envío</button>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Demo estática de referencia · Preparada para Cloudflare Pages · <span id="year"></span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
